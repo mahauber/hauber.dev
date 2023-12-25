@@ -1,0 +1,25 @@
+name: Deploy website to storage account
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Upload to blob storage
+      env:
+        STORAGE_CONNECTION_STRING: ${{ secrets.STORAGE_CONNECTION_STRING }}
+      run: |
+        echo "UPDATE BUILD FILES TO STORAGE ACCOUNT"
+        rm -rf .git .github README.md # dont upload these files
+        az storage blob upload-batch \
+        --auth-mode key \
+        --no-progress \
+        -d '$web' \
+        -s  \
+        --connection-string $STORAGE_CONNECTION_STRING \
+        --overwrite
