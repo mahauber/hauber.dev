@@ -13,15 +13,39 @@
     ================================================== -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
+    <!-- Open Graph
+    ================================================== -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:image" content="{{ ogImage if ogImage else site.ogImage }}">
+
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+
+    <!-- Structured data
+    ================================================== -->
+    {% if page.url == "/" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "{{ site.person.name }}",
+      "jobTitle": "{{ site.person.jobTitle }}",
+      "worksFor": { "@type": "Organization", "name": "{{ site.person.worksFor }}" },
+      "url": "{{ site.person.url }}",
+      "image": "{{ site.person.image }}",
+      "email": "{{ site.person.email }}",
+      "sameAs": {{ site.person.sameAs | dump | safe }}
+    }
+    </script>
+    {% endif %}
+
     <!-- CSS
     ================================================== -->
     <link rel="stylesheet" href="/css/styles.css">
     <link rel="stylesheet" href="/css/vendor.css">
     <link rel="icon" href="/favicon.ico">
-
-    <!-- script
-    ================================================== -->
-    <script defer src="/js/vendor/fontawesome/all.min.js"></script>
 </head>
 
 <body id="top">

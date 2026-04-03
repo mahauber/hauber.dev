@@ -1,0 +1,42 @@
+{
+  "url": "https://hauber.dev",
+  "ogImage": "https://hauber.dev/images/avatars/user-06.jpg",
+  "person": {
+    "name": "Matthias Hauber",
+    "jobTitle": "IT Consultant",
+    "worksFor": "PRODYNA",
+    "url": "https://hauber.dev",
+    "image": "https://hauber.dev/images/avatars/user-06.jpg",
+    "email": "mailto:matthias@hauber.dev",
+    "sameAs": [
+      "https://linkedin.com/in/matthias-hauber",
+      "https://github.com/mahauber"
+    ]
+  },
+  "social": [
+    {
+      "label": "Send an email",
+      "href": "mailto:matthias@hauber.dev",
+      "external": false,
+      "icon": "envelope"
+    },
+    {
+      "label": "PRODYNA",
+      "href": "https://prodyna.com",
+      "external": true,
+      "icon": "briefcase"
+    },
+    {
+      "label": "LinkedIn profile",
+      "href": "https://linkedin.com/in/matthias-hauber",
+      "external": true,
+      "icon": "linkedin"
+    },
+    {
+      "label": "GitHub profile",
+      "href": "https://github.com/mahauber",
+      "external": true,
+      "icon": "github"
+    }
+  ]
+}
