@@ -44,12 +44,12 @@
     {
       "title": "Azure Landing Zones",
       "icon": "cloud",
-      "text": "Enterprise-Scale architectures following the Cloud Adoption Framework — network, DNS, Entra ID — and maintainer of PRODYNA's CAF Terraform reference implementation."
+      "text": "Enterprise-Scale architectures following the Cloud Adoption Framework — including network, DNS, and Entra ID — implemented with Terraform."
     },
     {
       "title": "Sovereign Cloud with STACKIT",
       "icon": "shield",
-      "text": "Driving PRODYNA's STACKIT partnership and maintaining the official STACKIT landing zone implementation."
+      "text": "Landing zones and cloud infrastructure on STACKIT, the sovereign cloud from Germany."
     },
     {
       "title": "DevOps & Infrastructure as Code",
@@ -72,23 +72,5 @@
     "GitOps",
     "IT Security",
     "Cloud Adoption Framework"
-  ],
-  "credentials": [
-    {
-      "title": "CNCF Kubestronaut",
-      "text": "All five CNCF Kubernetes certifications — CKA, CKAD, CKS, KCNA, and KCSA — part of the program since April 2024."
-    },
-    {
-      "title": "Microsoft Certified",
-      "text": "Azure Solutions Architect Expert and DevOps Engineer Expert, plus Azure Administrator, AI Engineer, and Network Engineer."
-    },
-    {
-      "title": "GitHub & Scrum",
-      "text": "GitHub Actions and GitHub Advanced Security certified, PSM I — and GitHub Tech Lead at PRODYNA."
-    },
-    {
-      "title": "M.Sc. Applied Computer Science",
-      "text": "Esslingen University of Applied Sciences, specialization in IT security."
-    }
   ]
 }
