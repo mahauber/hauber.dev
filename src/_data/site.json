@@ -3,7 +3,7 @@
   "ogImage": "https://hauber.dev/images/matthias-hauber.jpg",
   "person": {
     "name": "Matthias Hauber",
-    "jobTitle": "DevOps & Cloud Engineer",
+    "jobTitle": "Senior Cloud Architect",
     "worksFor": "PRODYNA",
     "location": "Stuttgart, Germany",
     "url": "https://hauber.dev",
@@ -42,24 +42,24 @@
   ],
   "expertise": [
     {
-      "title": "Cloud Platforms on Azure",
+      "title": "Azure Landing Zones",
       "icon": "cloud",
-      "text": "Design and operation of Azure environments, including Enterprise-Scale landing zones built on the Cloud Adoption Framework."
+      "text": "Enterprise-Scale architectures following the Cloud Adoption Framework — network, DNS, Entra ID — and maintainer of PRODYNA's CAF Terraform reference implementation."
     },
     {
-      "title": "Kubernetes Operations",
-      "icon": "kubernetes",
-      "text": "Reliable day-2 operations for a large fleet of production Kubernetes clusters across customers, as part of PRODYNA Managed Services."
+      "title": "Sovereign Cloud with STACKIT",
+      "icon": "shield",
+      "text": "Driving PRODYNA's STACKIT partnership and maintaining the official STACKIT landing zone implementation."
     },
     {
       "title": "DevOps & Infrastructure as Code",
       "icon": "code",
-      "text": "Automated, reproducible infrastructure with Terraform, GitOps workflows, and CI/CD pipelines — with security built in from the start."
+      "text": "Automated, reproducible infrastructure with Terraform, Terragrunt, and GitHub — plus observability for Azure and Kubernetes with Datadog, the Grafana stack, and Prometheus."
     },
     {
-      "title": "Training & Workshops",
+      "title": "Training & Speaking",
       "icon": "academy",
-      "text": "Trainer for Kubernetes, Terraform, and Azure. Hands-on workshops that get teams productive with cloud-native technology."
+      "text": "Trainer for Kubernetes, Azure, GitHub, Terraform, and Terragrunt. Speaker at conferences such as Container Days and IT-Tage."
     }
   ],
   "skills": [
@@ -67,9 +67,28 @@
     "STACKIT",
     "Kubernetes",
     "Terraform",
+    "Terragrunt",
+    "GitHub",
     "GitOps",
-    "CI/CD",
     "IT Security",
     "Cloud Adoption Framework"
+  ],
+  "credentials": [
+    {
+      "title": "CNCF Kubestronaut",
+      "text": "All five CNCF Kubernetes certifications — CKA, CKAD, CKS, KCNA, and KCSA — part of the program since April 2024."
+    },
+    {
+      "title": "Microsoft Certified",
+      "text": "Azure Solutions Architect Expert and DevOps Engineer Expert, plus Azure Administrator, AI Engineer, and Network Engineer."
+    },
+    {
+      "title": "GitHub & Scrum",
+      "text": "GitHub Actions and GitHub Advanced Security certified, PSM I — and GitHub Tech Lead at PRODYNA."
+    },
+    {
+      "title": "M.Sc. Applied Computer Science",
+      "text": "Esslingen University of Applied Sciences, specialization in IT security."
+    }
   ]
 }

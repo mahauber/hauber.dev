@@ -1,7 +1,7 @@
 ---
 layout: base.njk
-title: "Matthias Hauber — DevOps & Cloud Engineer · Stuttgart"
-description: "DevOps & Cloud Engineer at PRODYNA in Stuttgart. Kubestronaut and trainer for Kubernetes, Terraform, and Azure. Specialized in cloud platforms, Kubernetes operations, and infrastructure as code."
+title: "Matthias Hauber — Senior Cloud Architect · Stuttgart"
+description: "Senior Cloud Architect at PRODYNA in Stuttgart. Kubestronaut, trainer, and conference speaker. Specialized in Azure and STACKIT landing zones, Kubernetes, and infrastructure as code."
 ---
 {% from "icons.njk" import render as icon %}
 
@@ -29,9 +29,10 @@ description: "DevOps & Cloud Engineer at PRODYNA in Stuttgart. Kubestronaut and 
                 <h1>Matthias Hauber</h1>
                 <p class="hero__role">{{ site.person.jobTitle }} at <a href="https://prodyna.com" target="_blank" rel="noopener noreferrer">PRODYNA</a></p>
                 <p class="hero__lede">
-                    I build and operate cloud platforms that teams can rely on —
-                    from Azure landing zones to production Kubernetes clusters.
-                    As a Kubestronaut and trainer, I also help teams master the
+                    I design cloud platforms and landing zones on Azure and
+                    STACKIT, and lead the Cloud Platform &amp; Landing Zones
+                    subdomain at PRODYNA. As a Kubestronaut, trainer, and
+                    conference speaker, I also help teams master cloud-native
                     technology themselves.
                 </p>
                 <div class="hero__actions">
@@ -66,27 +67,15 @@ description: "DevOps & Cloud Engineer at PRODYNA in Stuttgart. Kubestronaut and 
         <div class="container">
             <h2 id="credentials-heading">Credentials</h2>
             <ul class="credentials">
+                {% for item in site.credentials %}
                 <li>
                     <span class="credentials__check">{{ icon("check", 18) }}</span>
                     <div>
-                        <strong>CNCF Kubestronaut</strong>
-                        <p>Holder of all five CNCF Kubernetes certifications: CKA, CKAD, CKS, KCNA, and KCSA.</p>
+                        <strong>{{ item.title }}</strong>
+                        <p>{{ item.text }}</p>
                     </div>
                 </li>
-                <li>
-                    <span class="credentials__check">{{ icon("check", 18) }}</span>
-                    <div>
-                        <strong>Trainer for Kubernetes, Terraform &amp; Azure</strong>
-                        <p>Numerous workshops delivered for customer and internal teams.</p>
-                    </div>
-                </li>
-                <li>
-                    <span class="credentials__check">{{ icon("check", 18) }}</span>
-                    <div>
-                        <strong>Azure Enterprise-Scale</strong>
-                        <p>Building enterprise landing zones following the Microsoft Cloud Adoption Framework.</p>
-                    </div>
-                </li>
+                {% endfor %}
             </ul>
         </div>
     </section>
