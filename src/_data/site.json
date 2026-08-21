@@ -1,13 +1,14 @@
 {
   "url": "https://hauber.dev",
-  "ogImage": "https://hauber.dev/images/avatars/user-06.jpg",
+  "ogImage": "https://hauber.dev/images/matthias-hauber.jpg",
   "person": {
     "name": "Matthias Hauber",
-    "jobTitle": "IT Consultant",
+    "jobTitle": "DevOps & Cloud Engineer",
     "worksFor": "PRODYNA",
+    "location": "Stuttgart, Germany",
     "url": "https://hauber.dev",
-    "image": "https://hauber.dev/images/avatars/user-06.jpg",
-    "email": "mailto:matthias@hauber.dev",
+    "image": "https://hauber.dev/images/matthias-hauber.jpg",
+    "email": "matthias@hauber.dev",
     "sameAs": [
       "https://linkedin.com/in/matthias-hauber",
       "https://github.com/mahauber"
@@ -15,28 +16,59 @@
   },
   "social": [
     {
-      "label": "Send an email",
+      "label": "Email",
       "href": "mailto:matthias@hauber.dev",
       "external": false,
       "icon": "envelope"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://linkedin.com/in/matthias-hauber",
+      "external": true,
+      "icon": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/mahauber",
+      "external": true,
+      "icon": "github"
     },
     {
       "label": "PRODYNA",
       "href": "https://prodyna.com",
       "external": true,
       "icon": "briefcase"
-    },
-    {
-      "label": "LinkedIn profile",
-      "href": "https://linkedin.com/in/matthias-hauber",
-      "external": true,
-      "icon": "linkedin"
-    },
-    {
-      "label": "GitHub profile",
-      "href": "https://github.com/mahauber",
-      "external": true,
-      "icon": "github"
     }
+  ],
+  "expertise": [
+    {
+      "title": "Cloud Platforms on Azure",
+      "icon": "cloud",
+      "text": "Design and operation of Azure environments, including Enterprise-Scale landing zones built on the Cloud Adoption Framework."
+    },
+    {
+      "title": "Kubernetes Operations",
+      "icon": "kubernetes",
+      "text": "Reliable day-2 operations for a large fleet of production Kubernetes clusters across customers, as part of PRODYNA Managed Services."
+    },
+    {
+      "title": "DevOps & Infrastructure as Code",
+      "icon": "code",
+      "text": "Automated, reproducible infrastructure with Terraform, GitOps workflows, and CI/CD pipelines — with security built in from the start."
+    },
+    {
+      "title": "Training & Workshops",
+      "icon": "academy",
+      "text": "Trainer for Kubernetes, Terraform, and Azure. Hands-on workshops that get teams productive with cloud-native technology."
+    }
+  ],
+  "skills": [
+    "Azure",
+    "Kubernetes",
+    "Terraform",
+    "GitOps",
+    "CI/CD",
+    "IT Security",
+    "Cloud Adoption Framework"
   ]
 }

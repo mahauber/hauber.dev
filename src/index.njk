@@ -1,83 +1,105 @@
 ---
 layout: base.njk
-title: "Matthias Hauber | IT Consultant » Stuttgart"
-description: "IT Consultant based in Stuttgart. Currently focused on topics around Cloud Computing, DevOps and IT Security."
+title: "Matthias Hauber — DevOps & Cloud Engineer · Stuttgart"
+description: "DevOps & Cloud Engineer at PRODYNA in Stuttgart. Kubestronaut and trainer for Kubernetes, Terraform, and Azure. Specialized in cloud platforms, Kubernetes operations, and infrastructure as code."
 ---
-{% from "social-icons.njk" import render as icon %}
+{% from "icons.njk" import render as icon %}
 
-<!-- hero
-================================================== -->
-<section id="hero" class="s-hero target-section">
-    <div class="s-hero__bg rellax" data-rellax-speed="-7"></div>
-    <div class="row s-hero__content">
-        <div class="column">
-            <div class="s-hero__content-about">
-                <h1>I'm Matthias Hauber.</h1>
-                <h3>
-                    An <span>IT Consultant</span> based in Stuttgart. Focused on topics
-                    around <span>Cloud Computing</span>, <span>DevOps</span>
-                    and <span>IT Security</span>.
-                </h3>
-                <div class="s-hero__content-social">
-                    {% for link in site.social %}
-                    <a href="{{ link.href }}" aria-label="{{ link.label }}"{% if link.external %} target="_blank" rel="noopener noreferrer"{% endif %}>
-                        {{ icon(link.icon) }}
-                    </a>
+<header class="site-header">
+    <div class="container site-header__inner">
+        <a class="site-header__brand" href="/">hauber<span>.dev</span></a>
+        <nav class="site-header__social" aria-label="Profiles">
+            {% for link in site.social %}
+            <a href="{{ link.href }}" aria-label="{{ link.label }}" title="{{ link.label }}"{% if link.external %} target="_blank" rel="noopener noreferrer"{% endif %}>
+                {{ icon(link.icon, 20) }}
+            </a>
+            {% endfor %}
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <section class="hero">
+        <div class="container hero__inner">
+            <img class="hero__photo" src="/images/matthias-hauber.jpg" alt="Portrait of Matthias Hauber" width="256" height="256">
+            <div class="hero__text">
+                <p class="hero__kicker">
+                    {{ icon("location", 16) }} {{ site.person.location }}
+                </p>
+                <h1>Matthias Hauber</h1>
+                <p class="hero__role">{{ site.person.jobTitle }} at <a href="https://prodyna.com" target="_blank" rel="noopener noreferrer">PRODYNA</a></p>
+                <p class="hero__lede">
+                    I build and operate cloud platforms that teams can rely on —
+                    from Azure landing zones to production Kubernetes clusters.
+                    As a Kubestronaut and trainer, I also help teams master the
+                    technology themselves.
+                </p>
+                <div class="hero__actions">
+                    <a class="btn btn--primary" href="mailto:{{ site.person.email }}">{{ icon("envelope", 18) }} Get in touch</a>
+                    <a class="btn" href="https://linkedin.com/in/matthias-hauber" target="_blank" rel="noopener noreferrer">{{ icon("linkedin", 18) }} LinkedIn</a>
+                </div>
+                <ul class="chips" aria-label="Core technologies">
+                    {% for skill in site.skills %}
+                    <li>{{ skill }}</li>
                     {% endfor %}
-                </div>
-            </div> <!-- end s-hero__content-about -->
-        </div>
-    </div> <!-- s-hero__content -->
-
-    <div class="s-hero__scroll">
-        <a href="#about" class="s-hero__scroll-link smoothscroll">
-            <span class="scroll-arrow">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                     style="fill:rgba(0, 0, 0, 1);transform:;-ms-filter:"><path
-                        d="M18.707 12.707L17.293 11.293 13 15.586 13 6 11 6 11 15.586 6.707 11.293 5.293 12.707 12 19.414z"></path></svg>
-            </span>
-            <span class="scroll-text">Scroll Down</span>
-        </a>
-    </div> <!-- s-hero__scroll -->
-</section> <!-- end s-hero -->
-
-<!-- about
-================================================== -->
-<section id="about" class="s-about target-section">
-
-    <div class="row">
-        <div class="column large-3 tab-12">
-            <img class="s-about__pic" src="/images/avatars/user-06.jpg" alt="Matthias Hauber" loading="lazy">
-        </div>
-        <div class="column large-9 tab-12 s-about__content">
-            <h3>About Me</h3>
-            <p>
-                I am a <span style="color:white">DevOps and Cloud Engineer at PRODYNA</span>. As part of the Managed Services team, I am responsible for the seamless operation of a large number of Kubernetes clusters and Azure environments for various customers.
-                As a kubestronaut and <span style="color:white">trainer for Kubernetes, Terraform and Azure</span>, I have already been able to share my knowledge in numerous workshops.
-                Furthermore I am responsible for building up <span style="color:white">Azure Enterprise Scale environments</span> following the Cloud Adoption Framework.
-            </p>
-            <hr>
-            <div class="row s-about__content-bottom">
-                <div class="column w-1000-stack">
-                    <h3>Contact Details</h3>
-                    <p> For job inquiries or networking requests feel free to reach out to me at the following email
-                        address.<br>
-                        <a href="mailto:matthias@hauber.dev" style="color:white">matthias@hauber.dev</a>
-                        <br> Happy to hear from you, cheers!
-                    </p>
-                </div>
-                <div class="column w-1000-stack">
-                    <a href="mailto:matthias@hauber.dev" class="btn btn--download">
-                        <!--
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill:rgba(0, 0, 0, 1);transform:;-ms-filter:"><path d="M12 16L16 11 13 11 13 4 11 4 11 11 8 11z"></path><path d="M20,18H4v-7H2v7c0,1.103,0.897,2,2,2h16c1.103,0,2-0.897,2-2v-7h-2V18z"></path></svg>
-                        -->
-                        Contact via email
-                    </a>
-                </div>
+                </ul>
             </div>
         </div>
-    </div> <!-- end row -->
+    </section>
 
-</section> <!-- end s-about -->
+    <section class="section" aria-labelledby="expertise-heading">
+        <div class="container">
+            <h2 id="expertise-heading">What I do</h2>
+            <div class="card-grid">
+                {% for item in site.expertise %}
+                <article class="card">
+                    <div class="card__icon">{{ icon(item.icon, 22) }}</div>
+                    <h3>{{ item.title }}</h3>
+                    <p>{{ item.text }}</p>
+                </article>
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+
+    <section class="section" aria-labelledby="credentials-heading">
+        <div class="container">
+            <h2 id="credentials-heading">Credentials</h2>
+            <ul class="credentials">
+                <li>
+                    <span class="credentials__check">{{ icon("check", 18) }}</span>
+                    <div>
+                        <strong>CNCF Kubestronaut</strong>
+                        <p>Holder of all five CNCF Kubernetes certifications: CKA, CKAD, CKS, KCNA, and KCSA.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="credentials__check">{{ icon("check", 18) }}</span>
+                    <div>
+                        <strong>Trainer for Kubernetes, Terraform &amp; Azure</strong>
+                        <p>Numerous workshops delivered for customer and internal teams.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="credentials__check">{{ icon("check", 18) }}</span>
+                    <div>
+                        <strong>Azure Enterprise-Scale</strong>
+                        <p>Building enterprise landing zones following the Microsoft Cloud Adoption Framework.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section section--contact" aria-labelledby="contact-heading">
+        <div class="container contact">
+            <h2 id="contact-heading">Let's talk</h2>
+            <p>
+                For job inquiries, workshop requests, or networking — I'm happy to hear from you.
+            </p>
+            <a class="btn btn--primary btn--large" href="mailto:{{ site.person.email }}">{{ icon("envelope", 18) }} {{ site.person.email }}</a>
+        </div>
+    </section>
+</main>
 
 {% include "footer.njk" %}

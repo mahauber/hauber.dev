@@ -1,20 +1,15 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
+<html lang="en">
 <head>
-
-    <!--- basic page needs
-    ================================================== -->
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}">
-    <meta name="author" content="Matthias Hauber">
+    <meta name="author" content="{{ site.person.name }}">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
 
-    <!-- mobile specific metas
-    ================================================== -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- Open Graph
-    ================================================== -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ site.url }}{{ page.url }}">
     <meta property="og:title" content="{{ title }}">
@@ -22,9 +17,9 @@
     <meta property="og:image" content="{{ ogImage if ogImage else site.ogImage }}">
 
     <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/styles.css">
 
-    <!-- Structured data
-    ================================================== -->
     {% if page.url == "/" %}
     <script type="application/ld+json">
     {
@@ -33,28 +28,18 @@
       "name": "{{ site.person.name }}",
       "jobTitle": "{{ site.person.jobTitle }}",
       "worksFor": { "@type": "Organization", "name": "{{ site.person.worksFor }}" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Stuttgart", "addressCountry": "DE" },
       "url": "{{ site.person.url }}",
       "image": "{{ site.person.image }}",
-      "email": "{{ site.person.email }}",
+      "email": "mailto:{{ site.person.email }}",
       "sameAs": {{ site.person.sameAs | dump | safe }}
     }
     </script>
     {% endif %}
-
-    <!-- CSS
-    ================================================== -->
-    <link rel="stylesheet" href="/css/styles.css">
-    <link rel="stylesheet" href="/css/vendor.css">
-    <link rel="icon" href="/favicon.ico">
 </head>
 
-<body id="top">
-
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 {{ content | safe }}
-
-<!-- Java Script
-================================================== -->
-<script src="/js/plugins.js"></script>
-<script src="/js/main.js"></script>
 </body>
 </html>
