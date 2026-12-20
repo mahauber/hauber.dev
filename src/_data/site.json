@@ -8,7 +8,7 @@
     "location": "Stuttgart, Germany",
     "url": "https://hauber.dev",
     "image": "https://hauber.dev/images/matthias-hauber.jpg",
-    "email": "matthias@hauber.dev",
+    "email": "contact@hauber.dev",
     "sameAs": [
       "https://linkedin.com/in/matthias-hauber",
       "https://github.com/mahauber"
@@ -17,7 +17,7 @@
   "social": [
     {
       "label": "Email",
-      "href": "mailto:matthias@hauber.dev",
+      "href": "mailto:contact@hauber.dev",
       "external": false,
       "icon": "envelope"
     },
