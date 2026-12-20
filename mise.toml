@@ -1,0 +1,16 @@
+[tools]
+node = "24.24.0"
+
+[settings]
+lockfile = true
+
+[tasks.install]
+run = "npm ci"
+
+[tasks.build]
+depends = ["install"]
+run = "npm run build"
+
+[tasks.serve]
+depends = ["install"]
+run = "npm start"
